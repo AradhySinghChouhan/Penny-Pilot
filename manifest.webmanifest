@@ -1,0 +1,11 @@
+{
+  "name": "PennyPilot — Personal Finance (Updated)",
+  "short_name": "PennyPilot+",
+  "description": "A private, browser-only money tracker for India.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f4",
+  "theme_color": "#202944",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
